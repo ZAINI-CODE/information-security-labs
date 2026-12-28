@@ -19,7 +19,7 @@
 
 This collection documents practical Information Security coursework at Lahore Garrison University (BSCS, CC6306). It progresses from basic Python programming to classical and modern ciphers, cryptographic hashing, distributed trust, public-key cryptography, digital signatures, and certificate lifecycle management.
 
-Each lab directory contains the extracted source scripts in `code/`. Output artifacts are organized separately in `outputs/` as they are published. The original academic report archive is retained for reference.
+Each lab directory contains the extracted source scripts in `code/`. Every one of the 14 labs also has an `outputs/` directory with original screenshots where approved and privacy-safe transcribed results where images cannot be published. The original academic report archive is retained for reference.
 
 | Learning track | What you will explore |
 | :--- | :--- |
@@ -30,26 +30,35 @@ Each lab directory contains the extracted source scripts in `code/`. Output arti
 
 ## Lab index
 
-Open a lab to browse its code and available output artifacts.
+All 14 lab directories contain source files and output evidence. Use the links below to go directly to either folder.
 
-| Lab | Practical focus | Python files |
-| :---: | :--- | ---: |
-| [01](./Lab-01) | Python basics — loops, conditionals, input and guessing game | 7 |
-| [02](./Lab-02) | Data structures — lists, matrices, sets, tuples and dictionaries | 6 |
-| [03](./Lab-03) | Affine, multiplicative and transposition ciphers; CrypTool exploration | 3 |
-| [04](./Lab-04) | ARC4, Vernam, XSalsa20, custom stream cipher and key-reuse demonstration | 4 |
-| [05](./Lab-05) | AES-CBC text and file encryption (Task 3, Parts 1–2) | 2 |
-| [06](./Lab-06) | SHA-256 collisions, PBKDF2 stretching and salted password hashing | 4 |
-| [07](./Lab-07) | Blockchain mining rewards and peer-to-peer synchronization | 2 |
-| [08](./Lab-08) | Diffie–Hellman and a simulated man-in-the-middle exchange | 1 |
-| [09](./Lab-09) | Chinese Remainder Theorem using a naive numerical search | 1 |
-| [10](./Lab-10) | ElGamal encryption, ephemeral-key reuse and randomization | 3 |
-| [11](./Lab-11) | RSA encryption, small-modulus audit and PKI fundamentals | 1 |
-| [12](./Lab-12) | ECC point operations, ECDSA signing and signature verification | 6 |
-| [13](./Lab-13) | Self-signed certificates, validation, revocation and tests | 5 |
-| [14](./Lab-14) | CSR generation, X.509 certificates and CRL-based validation | 4 |
+| Lab | Practical focus | Python files | Source | Results |
+| :---: | :--- | ---: | :---: | :---: |
+| [01](./Lab-01) | Python basics — loops, conditionals, input and guessing game | 7 | [Code](./Lab-01/code) | [Outputs](./Lab-01/outputs) |
+| [02](./Lab-02) | Data structures — lists, matrices, sets, tuples and dictionaries | 6 | [Code](./Lab-02/code) | [Outputs](./Lab-02/outputs) |
+| [03](./Lab-03) | Affine, multiplicative and transposition ciphers; CrypTool exploration | 3 | [Code](./Lab-03/code) | [Outputs](./Lab-03/outputs) |
+| [04](./Lab-04) | ARC4, Vernam, XSalsa20, custom stream cipher and key-reuse demonstration | 4 | [Code](./Lab-04/code) | [Outputs](./Lab-04/outputs) |
+| [05](./Lab-05) | AES-CBC text and file encryption (Task 3, Parts 1–2) | 2 | [Code](./Lab-05/code) | [Outputs](./Lab-05/outputs) |
+| [06](./Lab-06) | SHA-256 collisions, PBKDF2 stretching and salted password hashing | 4 | [Code](./Lab-06/code) | [Outputs](./Lab-06/outputs) |
+| [07](./Lab-07) | Blockchain mining rewards and peer-to-peer synchronization | 2 | [Code](./Lab-07/code) | [Outputs](./Lab-07/outputs) |
+| [08](./Lab-08) | Diffie–Hellman and a simulated man-in-the-middle exchange | 1 | [Code](./Lab-08/code) | [Outputs](./Lab-08/outputs) |
+| [09](./Lab-09) | Chinese Remainder Theorem using a naive numerical search | 1 | [Code](./Lab-09/code) | [Outputs](./Lab-09/outputs) |
+| [10](./Lab-10) | ElGamal encryption, ephemeral-key reuse and randomization | 3 | [Code](./Lab-10/code) | [Outputs](./Lab-10/outputs) |
+| [11](./Lab-11) | RSA encryption, small-modulus audit and PKI fundamentals | 1 | [Code](./Lab-11/code) | [Outputs](./Lab-11/outputs) |
+| [12](./Lab-12) | ECC point operations, ECDSA signing and signature verification | 6 | [Code](./Lab-12/code) | [Outputs](./Lab-12/outputs) |
+| [13](./Lab-13) | Self-signed certificates, validation, revocation and tests | 5 | [Code](./Lab-13/code) | [Outputs](./Lab-13/outputs) |
+| [14](./Lab-14) | CSR generation, X.509 certificates and CRL-based validation | 4 | [Code](./Lab-14/code) | [Outputs](./Lab-14/outputs) |
 
 > The supplied Lab 05 report contains only Task 3's two AES programs; missing earlier code is not fabricated. Labs 08 and 11 retain their original multi-task programs. Lab 03 also includes a note for its non-Python CrypTool exercise.
+
+## Output evidence
+
+The extracted submission contains **52 task output records** across 14 labs. Original screenshots are included where safe; text files preserve observed results from withheld or unavailable images, without publishing private keys, passwords, phone numbers, or private notebook links. These records are from the supplied reports, not newly executed tests.
+
+| Python fundamentals | Classical cryptography |
+| :---: | :---: |
+| [![Prime checking output](./Lab-01/outputs/task_03_prime_check.jpeg)](./Lab-01/outputs/task_03_prime_check.jpeg) | [![Affine cipher output](./Lab-03/outputs/task_01_affine_cipher.jpeg)](./Lab-03/outputs/task_01_affine_cipher.jpeg) |
+| [Lab 01 results](./Lab-01/outputs) | [Lab 03 results](./Lab-03/outputs) |
 
 ## Selected experiments
 
