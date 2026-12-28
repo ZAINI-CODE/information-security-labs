@@ -1,0 +1,2 @@
+Report evidence: CrypTool 2 Vigenère analysis displayed ranked candidate keys and decrypted text. The original screenshot was not approved for public upload by the security check.
+Source: original student lab report; this is a transcription/summary, not a new execution.
