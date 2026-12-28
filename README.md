@@ -1,172 +1,112 @@
 # Information Security Labs
 
-![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
-![Domain](https://img.shields.io/badge/Domain-Information%20Security-0969DA)
-![Purpose](https://img.shields.io/badge/Purpose-Educational-238636)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Security](https://img.shields.io/badge/Information-Security-0969DA)
+![Labs](https://img.shields.io/badge/Labs-14-238636)
 
-A collection of academic information security lab materials for exploring cryptography, data integrity, authentication, and secure communication through practical exercises.
+Practical BSCS Information Security laboratory exercises covering cryptography, hashing, blockchain, digital signatures and public-key infrastructure.
 
-## Table of contents
+## Lab collection
 
-- [Overview](#overview)
-- [Learning objectives](#learning-objectives)
-- [Technology stack](#technology-stack)
-- [Requirements](#requirements)
-- [Getting started](#getting-started)
-- [Repository structure](#repository-structure)
-- [Running the labs](#running-the-labs)
-- [Version control](#version-control)
-- [Security and responsible use](#security-and-responsible-use)
+The original reports are available in the [lab archive](./Information%20Security_%20Lab.zip). The repository is being organized into 14 individual lab directories, with separate Python source and output files for each practical task. Source extraction is in progress; directory presence alone does not indicate a completed lab.
 
-## Overview
-
-This repository distributes information security laboratory materials in a downloadable ZIP archive. It is intended for computer science students and learners interested in practical security fundamentals.
-
-## Learning objectives
-
-The following are relevant study areas for information security labs; consult the extracted materials for the exact exercises included.
-
-| Area | Concepts |
+| Lab | Topic |
 | --- | --- |
-| Cryptography | Symmetric and asymmetric encryption, modular arithmetic |
-| Key exchange | Diffie–Hellman and secure communication |
-| Hashing | SHA-256, HMAC, salting and password stretching |
-| Public-key cryptography | RSA, ElGamal and elliptic curve cryptography |
-| Authentication | Digital signatures and certificate validation |
-| PKI | X.509 certificates, CSRs and revocation |
-| Integrity | Hash verification and blockchain fundamentals |
+| 01–04 | Foundational security exercises (see original reports) |
+| 05 | AES block ciphers and file encryption |
+| 06 | SHA-256, birthday collisions and password hashing |
+| 07 | Blockchain mining rewards and peer synchronization |
+| 08 | Diffie–Hellman key exchange |
+| 09 | Chinese Remainder Theorem |
+| 10 | ElGamal cryptosystem |
+| 11 | RSA and public-key authenticity |
+| 12 | Elliptic curve cryptography and ECDSA |
+| 13 | Digital certificates and revocation |
+| 14 | Public-key infrastructure, CSR and CRL |
 
 ## Technology stack
 
-The following is a recommended environment for Python-based security exercises, rather than a verified inventory of the archive.
-
 | Technology | Purpose |
 | --- | --- |
-| Python 3 | Implementing and executing lab exercises |
-| hashlib | Hashing and PBKDF2 |
-| hmac | Message authentication |
-| secrets | Cryptographically secure random values |
-| cryptography | Public-key algorithms, signatures and certificates |
-| pip / venv | Dependency and environment management |
-| Git / GitHub | Source distribution and version control |
-| VS Code or Jupyter | Optional development environment |
+| Python 3.10+ | Lab implementation |
+| hashlib, hmac | Hashing and authentication |
+| secrets | Secure random number generation |
+| PyCryptodome | AES encryption |
+| ecdsa | Elliptic curve signatures |
+| cryptography | RSA keys, X.509 certificates and CRLs |
+| Git / GitHub | Version control |
+| VS Code / Google Colab | Optional execution environments |
 
-## Requirements
+## Requirements and setup
 
-- Python 3.10 or newer recommended (check individual exercise compatibility).
-- pip and Python virtual environment support.
-- Windows, macOS or Linux.
-- Git, if cloning rather than downloading.
-- A ZIP extraction utility and a text editor or IDE.
-- Internet access for initial dependency installation.
-
-## Getting started
-
-### 1. Clone or download
+Install Python 3.10 or newer, pip and optionally Git. Windows, Linux and macOS are supported by the recommended Python environment.
 
 ```bash
 git clone https://github.com/ZAINI-CODE/information-security-labs.git
 cd information-security-labs
-```
-
-Alternatively, [download the lab archive](./Information%20Security_%20Lab.zip) directly from GitHub.
-
-### 2. Extract the lab materials
-
-Windows PowerShell:
-
-```powershell
-Expand-Archive -LiteralPath "Information Security_ Lab.zip" -DestinationPath "labs"
-```
-
-macOS / Linux:
-
-```bash
-unzip "Information Security_ Lab.zip" -d labs
-```
-
-### 3. Create an isolated Python environment
-
-```bash
 python -m venv .venv
 ```
 
-Windows PowerShell:
+Activate the environment on Windows PowerShell:
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
 ```
 
-macOS / Linux:
+On Linux or macOS:
 
 ```bash
 source .venv/bin/activate
 ```
 
-### 4. Install dependencies
-
-If the extracted materials contain a requirements.txt file, navigate to its directory and run:
+Install the external packages used in the reviewed lab reports:
 
 ```bash
-python -m pip install -r requirements.txt
+python -m pip install pycryptodome ecdsa "cryptography>=42"
 ```
 
-For exercises importing the cryptography package, if no dependency manifest is provided:
-
-```bash
-python -m pip install cryptography
-```
-
-Standard-library modules such as hashlib, hmac and secrets do not require separate installation. Install other packages only as required by individual exercises.
+Standard-library modules do not require installation. Additional dependencies may be needed for individual exercises.
 
 ## Repository structure
 
+Target organization:
+
 ```text
 information-security-labs/
+├── Lab-01/
+├── Lab-02/
+├── ...
+├── Lab-14/
+│   ├── task_01.py
+│   ├── output_01.txt
+│   ├── task_02.py
+│   └── output_02.txt
 ├── Information Security_ Lab.zip
 └── README.md
 ```
 
-The lab materials are packaged in the ZIP archive rather than exposed as individual source files at the repository root.
+Each lab will contain its original task code and corresponding output separately. Original screenshot outputs may be stored as PNG files instead of text. The tree illustrates the intended naming convention, not a verified inventory.
 
-## Running the labs
+## Running exercises
 
-1. Open the extracted labs directory in your editor.
-2. Select an exercise and read its instructions.
-3. Activate the virtual environment and install any required dependencies.
-4. Run the selected Python script using the actual filename:
+After the relevant source file has been added, open its lab directory and run the actual Python filename:
 
-   ```bash
-   python path/to/exercise.py
-   ```
+```bash
+python task_01.py
+```
 
-5. Review the output and compare it with the exercise requirements.
-
-The command above is a template; replace the path with the actual extracted script path.
-
-## Troubleshooting
-
-| Issue | Suggested resolution |
-| --- | --- |
-| Python not found | Install Python and check that it is on PATH; on Windows try the py launcher. |
-| ModuleNotFoundError | Activate the environment and install the dependency required by the script. |
-| File not found | Extract the archive and check the script path. |
-| PowerShell activation blocked | Use the virtual environment interpreter directly, e.g. .venv\Scripts\python.exe. |
+Some exercises depend on earlier tasks. Random keys, signatures, timestamps and execution times may differ between runs.
 
 ## Version control
 
-Use focused commits for individual changes, with concise descriptive messages. Avoid committing virtual environments, caches, private keys, credentials or generated sensitive files.
+Each task should receive a focused commit with a descriptive 4–8 word message. Keep code and its corresponding output together where possible. Do not commit credentials, production private keys, virtual environments or caches.
 
-## Security and responsible use
+## Responsible use
 
-These materials are intended for education and authorized laboratory environments. Use only test data and systems you own or have permission to assess. Educational cryptographic implementations and deliberately weakened parameters must not be used to protect production data.
-
-## License
-
-No standalone license file is currently present at the repository root. Do not assume that public availability grants unrestricted redistribution rights.
+These exercises are for authorized academic environments only. Toy cryptographic parameters and intentionally insecure examples are not suitable for production.
 
 ## Maintainer
 
-[ZAINI-CODE](https://github.com/ZAINI-CODE)
+[ZAINI-CODE](https://github.com/ZAINI-CODE) · [Report an issue](https://github.com/ZAINI-CODE/information-security-labs/issues)
 
-For questions or corrections, use the repository's [Issues](https://github.com/ZAINI-CODE/information-security-labs/issues) page.
+No standalone license has been specified.
