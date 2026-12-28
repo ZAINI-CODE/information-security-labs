@@ -1,0 +1,2 @@
+Three blocks mined; Miner_A received 100 coins and Miner_B received 50 coins.
+Source: original student lab report (transcribed observation, not a new execution).

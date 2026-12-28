@@ -1,0 +1,2 @@
+Toy ElGamal ephemeral-key reuse demonstration recovered the target message successfully.
+Source: original student lab report (transcribed observation, not a new execution).

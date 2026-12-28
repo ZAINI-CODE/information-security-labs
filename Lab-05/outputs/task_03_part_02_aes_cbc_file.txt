@@ -1,0 +1,2 @@
+File encryption and decryption completed successfully. Original and restored size: 94,000 bytes. Restoration successful: True. Screenshot omitted because it displays a symmetric key.
+Source: original student lab report (transcribed observation, not a new execution).

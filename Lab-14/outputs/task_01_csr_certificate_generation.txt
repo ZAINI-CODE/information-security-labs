@@ -1,0 +1,2 @@
+RSA key pair, CSR with valid signature, and self-signed X.509 certificate generated successfully.
+Source: original student lab report (transcribed observation, not a new execution).

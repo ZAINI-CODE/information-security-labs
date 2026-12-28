@@ -1,0 +1,2 @@
+Valid, expired and revoked certificate cases were correctly classified.
+Source: original student lab report (transcribed observation, not a new execution).

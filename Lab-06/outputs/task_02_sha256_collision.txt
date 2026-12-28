@@ -1,0 +1,2 @@
+No full SHA-256 collision was found after 100,000 attempts.
+Source: original student lab report (transcribed observation, not a new execution).

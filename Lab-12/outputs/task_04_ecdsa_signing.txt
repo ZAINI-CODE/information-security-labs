@@ -1,0 +1,2 @@
+ECDSA signing generated a signature successfully. Screenshot omitted because it displays a private signing key.
+Source: original student lab report (transcribed observation, not a new execution).

@@ -1,0 +1,2 @@
+The custom stream cipher restored the original message.
+Source: original student lab report (transcribed observation, not a new execution).

@@ -1,0 +1,2 @@
+Point doubling: P = (5, 1), 2P = (6, 3).
+Source: original student lab report (transcribed observation, not a new execution).

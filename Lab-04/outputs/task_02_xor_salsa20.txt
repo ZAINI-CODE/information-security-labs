@@ -1,0 +1,2 @@
+XOR property verified; two Salsa20 ciphertexts differ and decrypt to the original text.
+Source: original student lab report (transcribed observation, not a new execution).

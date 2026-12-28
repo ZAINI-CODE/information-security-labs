@@ -1,0 +1,2 @@
+Valid, revoked and invalid certificate cases correctly classified.
+Source: original student lab report (transcribed observation, not a new execution).

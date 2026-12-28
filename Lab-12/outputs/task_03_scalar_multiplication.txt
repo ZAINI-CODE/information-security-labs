@@ -1,0 +1,2 @@
+Scalar multiplication: base point (5, 1), scalar 7, 7P = (0, 6).
+Source: original student lab report (transcribed observation, not a new execution).

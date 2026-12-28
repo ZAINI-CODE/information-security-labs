@@ -1,0 +1,2 @@
+Classroom known-plaintext experiment recovered the target message successfully.
+Source: original student lab report (transcribed observation, not a new execution).

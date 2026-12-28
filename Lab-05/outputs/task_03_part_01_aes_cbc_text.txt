@@ -1,0 +1,2 @@
+AES-CBC text encryption and decryption completed successfully. Decrypted text matched the original: True. Screenshot omitted because it displays a symmetric key.
+Source: original student lab report (transcribed observation, not a new execution).

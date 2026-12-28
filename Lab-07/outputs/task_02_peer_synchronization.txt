@@ -1,0 +1,2 @@
+Three nodes held two blocks each. Block counts and blockchains matched; synchronization successful. Screenshot omitted because it displays a private notebook link.
+Source: original student lab report (transcribed observation, not a new execution).

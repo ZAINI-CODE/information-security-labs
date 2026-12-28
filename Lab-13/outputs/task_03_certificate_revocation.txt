@@ -1,0 +1,2 @@
+CRL created successfully with one revoked certificate.
+Source: original student lab report (transcribed observation, not a new execution).

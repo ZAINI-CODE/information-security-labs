@@ -1,0 +1,2 @@
+Point addition: P = (5, 1), Q = (6, 3), P + Q = (10, 6).
+Source: original student lab report (transcribed observation, not a new execution).

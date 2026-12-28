@@ -1,0 +1,2 @@
+ElGamal decryption restored the original message; successful: True. Screenshot omitted because it displays a private key.
+Source: original student lab report (transcribed observation, not a new execution).

@@ -1,0 +1,1 @@
+The original report screenshot is withheld because it displays a password entered during the lab. Run the code with a disposable example password to see the output.

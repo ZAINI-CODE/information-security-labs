@@ -1,0 +1,2 @@
+Smallest positive solution x = 23; remainders 2, 3 and 2 for 3, 5 and 7.
+Source: original student lab report (transcribed observation, not a new execution).

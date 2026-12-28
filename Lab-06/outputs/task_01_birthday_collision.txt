@@ -1,0 +1,2 @@
+A collision in a 16-bit truncated hash was found after 323 attempts.
+Source: original student lab report (transcribed observation, not a new execution).

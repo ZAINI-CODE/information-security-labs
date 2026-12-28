@@ -1,0 +1,2 @@
+ARC4 and Vernam encryption/decryption were demonstrated; using the wrong key produced a different result.
+Source: original student lab report (transcribed observation, not a new execution).

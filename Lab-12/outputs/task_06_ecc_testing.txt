@@ -1,0 +1,2 @@
+ECC operation results were shown; valid signature test passed, and invalid message and signature were rejected.
+Source: original student lab report (transcribed observation, not a new execution).

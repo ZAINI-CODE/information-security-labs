@@ -1,0 +1,2 @@
+Certificate status: REVOKED.
+Source: original student lab report (transcribed observation, not a new execution).

@@ -1,0 +1,2 @@
+RSA key-pair and self-signed certificate generation were successful.
+Source: original student lab report (transcribed observation, not a new execution).

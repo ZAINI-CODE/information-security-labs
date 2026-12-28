@@ -1,0 +1,2 @@
+Certificate loaded; signature and validity period valid; validation successful.
+Source: original student lab report (transcribed observation, not a new execution).

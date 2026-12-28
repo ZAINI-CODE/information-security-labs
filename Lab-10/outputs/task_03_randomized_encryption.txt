@@ -1,0 +1,2 @@
+Two distinct ciphertexts decrypted to the original plaintext. Both decryptions successful: True.
+Source: original student lab report (transcribed observation, not a new execution).

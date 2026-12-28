@@ -1,0 +1,2 @@
+RSA encryption and decryption successful: True. The classroom weak-key demonstration recovered the message. The PKI portion explains public-key authentication. Screenshot omitted because it displays private keys.
+Source: original student lab report (transcribed observation, not a new execution).
