@@ -1,1 +1,14 @@
-The original report screenshot is withheld because it displays a password entered during the lab. Run the code with a disposable example password to see the output.
+Actual execution output (Python runtime; fictional test inputs only).
+
+Enter a password: DemoPassword-Only-2026!
+Iterations: 1000
+Derived Hash: 455c9d097f64ae9fff068b69c23c5be6e7c34a10d0fbd84a35b7a074d6441d79
+Execution Time: 0.00040111299995260197 seconds
+
+Iterations: 10000
+Derived Hash: a42f80962dc0205ebba2893028acdb75c80b1078a6d1d49768707eca65faa8dc
+Execution Time: 0.0013831169999320991 seconds
+
+Iterations: 100000
+Derived Hash: f1999e95fdfb32c23d073a0652dd84c4134c92ee6a11715432fc87988e43aeff
+Execution Time: 0.016173966999986078 seconds
