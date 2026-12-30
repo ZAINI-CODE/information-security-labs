@@ -1,1 +1,5 @@
-The original report screenshot is withheld because it includes contact details. Run the anonymized phone book exercise to see the lookup result.
+Actual execution output (Python runtime; fictional test inputs only).
+
+First name: Example
+Last name: Student
+Number: PHONE-001
